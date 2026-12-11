@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "taschenrechner",
+	"version": "${version}",
+	"name": "Taschenrechner",
+	"description": "Taschenrechner per Hotkey in der Bildschirmmitte. Das Spiel laeuft dahinter weiter.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"de.taschenrechner.TaschenrechnerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
